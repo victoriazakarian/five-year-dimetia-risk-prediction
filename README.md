@@ -1,0 +1,41 @@
+Five-Year Dementia Risk Prediction
+Project Overview
+A machine learning project designed to predict dementia onset within five years using clinical and cognitive assessment data from the PAQUID longitudinal study.
+Dataset
+2,250 original observations
+500 unique patients
+12 variables
+321 eligible patients for predictive modeling
+31 positive and 290 negative cases
+Methodology
+Data collection and web scraping
+Data cleaning and preprocessing
+Exploratory Data Analysis (EDA)
+Pearson and Spearman correlation analysis
+Feature engineering
+Hyperparameter optimization
+Nested cross-validation
+Machine Learning Algorithms
+Decision Tree
+K-Nearest Neighbors
+Logistic Regression
+Gaussian Naive Bayes
+Support Vector Machine
+Random Forest
+Unsupervised Learning
+Principal Component Analysis (PCA)
+K-Means clustering
+Silhouette score analysis
+Final Results
+Metric Nested Cross-Validation
+Accuracy 84.79%
+Recall 80.00%
+Technologies
+Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, BeautifulSoup, Jupyter Notebook.
+Google Colab
+View the complete project
+Author
+Victoria Zakaryan
+French University in Armenia (UFAR)
+Disclaimer
+This project is intended for academic research and is not a clinical diagnostic tool.
